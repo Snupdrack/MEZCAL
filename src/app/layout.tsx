@@ -16,8 +16,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Mezcal Espadín | Catálogo Digital - Mezcal Artesanal de Oaxaca",
-  description:
+  title: "Mezcal Francisco Ruiz | Catálogo Digital - Mezcal Artesanal de Oaxaca",
+  description: "Mezcal Artesanal Francisco Ruiz.
     "Mezcal Artesanal Espadín Joven. Elaborado de manera artesanal en pequeños lotes con maguey Espadín maduro. Hecho en Oaxaca, México. 45% Alc. Vol.",
   keywords: [
     "Mezcal",
@@ -33,8 +33,8 @@ export const metadata: Metadata = {
     icon: "/mezcal-brand.png",
   },
   openGraph: {
-    title: "Mezcal Espadín | Mezcal Artesanal de Oaxaca",
-    description:
+    title: "Mezcal Francisco Ruiz | Mezcal Artesanal de Oaxaca",
+    description: "Mezcal Artesanal Francisco Ruiz.
       "Mezcal Artesanal Espadín Joven. 100% Maguey. Hecho en Oaxaca, México.",
     type: "website",
     images: ["/mezcal-hero.png"],
