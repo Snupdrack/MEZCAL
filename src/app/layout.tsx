@@ -16,26 +16,26 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Mezcal Francisco Ruiz | Catálogo Digital - Mezcal Artesanal de Oaxaca",
-  description: "Mezcal Artesanal Francisco Ruiz.
-    "Mezcal Artesanal Espadín Joven. Elaborado de manera artesanal en pequeños lotes con maguey Espadín maduro. Hecho en Oaxaca, México. 45% Alc. Vol.",
+  title: "Mezcal Francisco Ruiz | Mezcal Artesanal de Oaxaca",
+  description:
+    "Mezcal Artesanal Francisco Ruiz. Elaborado en pequeños lotes con maguey Espadín maduro, cocido en hornos de piedra y destilado en alambique de cobre. Mitla, Oaxaca, México. 45% Alc. Vol.",
   keywords: [
-    "Mezcal",
+    "Mezcal Francisco Ruiz",
+    "Mezcal Artesanal",
     "Espadín",
-    "Artesanal",
     "Oaxaca",
     "México",
-    "Joven",
+    "Mitla",
     "Maguey",
-    "Catálogo Digital",
+    "Cremas de Mezcal",
   ],
   icons: {
     icon: "/mezcal-brand.png",
   },
   openGraph: {
     title: "Mezcal Francisco Ruiz | Mezcal Artesanal de Oaxaca",
-    description: "Mezcal Artesanal Francisco Ruiz.
-      "Mezcal Artesanal Espadín Joven. 100% Maguey. Hecho en Oaxaca, México.",
+    description:
+      "Mezcal Artesanal Francisco Ruiz. 100% Maguey Espadín. Embotellado, a granel y cremas. Hecho en Mitla, Oaxaca, México.",
     type: "website",
     images: ["/mezcal-hero.png"],
   },
